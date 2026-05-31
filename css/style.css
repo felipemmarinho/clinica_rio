@@ -1,0 +1,31 @@
+.footer-custom {
+    background-color: #324378; /* cor personalizada */
+}
+
+.aparencia {
+    background-color: #324378; /* cor personalizada */
+    color: white; /* cor do texto */
+    border-radius: 5px; /* bordas arredondadas */
+    margin-right: 10px; /* espaçamento entre os botões */
+    color: white; /* cor do texto */
+}
+
+.avanco{
+    text-indent: 20px;
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+.btn-lg {
+    min-width: 220px;
+}
